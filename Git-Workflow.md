@@ -1,7 +1,7 @@
 ## Raising PR (Gotcha)
 Make sure when you are raising a PR (pull request), you choose your own `master` branch as the _base_, and not `kaziplused:master`. See illustration below:
 
-<img width="1022" alt="screen shot 2017-03-06 at 2 06 58 am" src="https://cloud.githubusercontent.com/assets/261265/23847322/e81588e2-07e2-11e7-8475-4960d4f48075.png">
+<img width="1045" alt="screen shot 2017-03-13 at 11 46 19 am" src="https://cloud.githubusercontent.com/assets/261265/23847370/110434ba-07e3-11e7-9446-d8334c065c82.png">
 
 
 ## How to Keep your _fork_ up-to-date
